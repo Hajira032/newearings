@@ -19,7 +19,7 @@ const HomePage: React.FC<HomePageProps> = ({ onQuickView }) => {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/1191531/pexels-photo-1191531.jpeg?auto=compress&cs=tinysrgb&w=1260')`,
+            backgroundImage: `url('/assets/images/images(1).png')`,
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent" />
@@ -178,7 +178,7 @@ const HomePage: React.FC<HomePageProps> = ({ onQuickView }) => {
               <div className="relative w-72 h-72">
                 <div className="absolute inset-0 bg-white/20 rounded-full blur-3xl" />
                 <img
-                  src="https://images.pexels.com/photos/6940483/pexels-photo-6940483.jpeg?auto=compress&cs=tinysrgb&w=600"
+                  src="/assets/images/images(2).png"
                   alt="Custom earrings"
                   className="relative w-full h-full object-cover rounded-full shadow-2xl"
                 />
@@ -195,7 +195,7 @@ const HomePage: React.FC<HomePageProps> = ({ onQuickView }) => {
             <div className="relative">
               <div className="aspect-[4/5] rounded-2xl overflow-hidden">
                 <img
-                  src="https://images.pexels.com/photos/1191533/pexels-photo-1191533.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  src="/assets/images/images(3).png"
                   alt="Artisan crafting jewelry"
                   className="w-full h-full object-cover"
                 />
